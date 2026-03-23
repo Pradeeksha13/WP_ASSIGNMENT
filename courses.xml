@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="courses.xsd">
+
+    <course>
+        <title>Web Development Bootcamp</title>
+        <instructor>John Doe</instructor>
+        <price>999</price>
+        <rating>4.5</rating>
+        <link>web.html</link>
+    </course>
+
+    <course>
+        <title>Python Programming Masterclass</title>
+        <instructor>David Smith</instructor>
+        <price>1199</price>
+        <rating>4.8</rating>
+        <link>python.html</link>
+    </course>
+
+    <course>
+        <title>Data Structures and Algorithms</title>
+        <instructor>Anjali Sharma</instructor>
+        <price>1299</price>
+        <rating>4.7</rating>
+        <link>data-structures.html</link>
+    </course>
+
+    <course>
+        <title>Machine Learning Basics</title>
+        <instructor>Rahul Verma</instructor>
+        <price>1499</price>
+        <rating>4.4</rating>
+        <link>machine-learning.html</link>
+    </course>
+
+</courses>

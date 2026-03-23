@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register/Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<style>
+    body{
+        background-color: ivory;
+    }
+    h1{
+        text-align: center;
+    }
+</style>
+<body>
+
+<h1>Register</h1>
+
+<form onsubmit="return validateForm()">
+   <b>Name:</b> <input type="text" id="name"><br>
+   <b>Email:</b> <input type="email" id="email"><br>
+   <b>Password:</b> <input type="password" id="password"><br>
+   <b>Confirm Password:</b> <input type="password" id="confirm"><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
